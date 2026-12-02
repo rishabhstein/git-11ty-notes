@@ -1,7 +1,7 @@
 ---
 title: "Marcus Aurelius"
 cdate: 2024-09-04
-mdate: 2026-10-27T15:34
+mdate: 2026-12-02T19:20
 date: Last Modified
 tags:
   - philosophy
@@ -10,7 +10,7 @@ info:
   - "School: Stoicism"
   - "Known for: First Philosopher King"
   - "Students: [[antoninus|Antoninus]]"
-image: "2026-10-04-1791125830197-meditations-by-marcus.jpg"
+image: "2026-10-04-1791125830197-meditations-by-marcus.jpeg"
 ---
 
 One of the most popular Roman king in modern times, known for his philosophical approach during his reign, which was in contradiction to other rulers who preceeded or succeeded him. Even his own son abandoned the idea of Rome as a republic—which he himself admired—and became a rutheless tyrant. 

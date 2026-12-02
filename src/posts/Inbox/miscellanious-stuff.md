@@ -1,7 +1,7 @@
 ---
 title: "Miscellanious Stuff"
 cdate: 2026-10-20
-mdate: 2026-10-20T22:19
+mdate: 2026-10-27T19:00
 date: Last Modified
 tags:
   - inbox
@@ -15,6 +15,9 @@ I realized that this website itself follow the idea of commonplace book. Interes
 **See Also:** 
 - [[Philosophy/Anaximenes]]
 - [[Philosophy/Anaximander]]
+
+**Recommend:**
+- [Commonplace Books](https://www.youtube.com/watch?v=CcBy_b_43c0) by Jared Henderson
 
 
 ## Meme
